@@ -3,6 +3,16 @@
 All notable changes to eventhub-otlp-mapper will be documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1.14] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.1.13, each with green checks:
+
+- security(deps): verwundbare Pakete anheben (#64)
+
+---
+
 ## [1.1.13] - 2026-10-12
 
 ### Changed
