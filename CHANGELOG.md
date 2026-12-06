@@ -3,6 +3,18 @@
 All notable changes to eventhub-otlp-mapper will be documented here.
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1.15] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.1.14, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#67)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#53)
+- chore(deps): bump the python group across 1 directory with 22 updates (#66)
+
+---
+
 ## [1.1.14] - 2026-12-05
 
 ### Changed
