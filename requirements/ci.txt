@@ -20,9 +20,9 @@ azure-identity==1.27.1 \
     --hash=sha256:27f2bab0b12b159128ea9d8c3b4afeb4b15254f042d8935f031f953b27454e23 \
     --hash=sha256:a6b87817ee08c59e79bc082698b247ab26ee9db368322437acb623fb29b21b13
     # via azure-monitor-opentelemetry-exporter
-azure-monitor-opentelemetry-exporter==1.0.0b58 \
-    --hash=sha256:5152d75bd9780fef02fcc9550e0323ba3f661a8fcba017ea04b027151ae0932e \
-    --hash=sha256:cf036f7a99515d4e6626f3c33e5ac1ae633731882239542353e1f4a17285e9fc
+azure-monitor-opentelemetry-exporter==1.0.0b61 \
+    --hash=sha256:4f089ff78b09c03b4441fba3b8dce5ff1e82eb4ac6d076dbac0ed1626abbb1fb \
+    --hash=sha256:ef834d47698e6930f5f0cc3e267ad3eec17f4054b6a8c1d798520a4d94a78bea
     # via eventhub-otlp-mapper (pyproject.toml)
 boolean-py==5.0 \
     --hash=sha256:60cbc4bad079753721d32649545505362c754e121570ada4658b852a3a318d95 \
